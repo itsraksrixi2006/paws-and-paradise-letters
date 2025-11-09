@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>🐾 Rixi’s Love Letters — Paws & Paradise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Chewy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>🐾 Rixi’s Love Letters — Paws & Paradise</h1>
+      <p class="subtitle">Type your name to open your secret letter 💖</p>
+    </header>
+
+    <div class="panel">
+      <div class="input-row">
+        <input type="text" id="nameInput" placeholder="Enter your name (e.g. Sherlly)">
+        <button id="startBtn">Start ❤️</button>
+      </div>
+
+      <div class="heart-stage" id="heartStage">
+        <div class="heart-wrap"><div class="heart" id="heartEmoji">💗</div></div>
+        <div class="progress"><div class="bar" id="heartBar"></div></div>
+        <div class="percent" id="heartPercent">0%</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal">
+    <div class="modal-card">
+      <div class="modal-grid">
+        <div class="letter-box">
+          <div class="letter-inner" id="letterInner"></div>
+          <div class="love-line" id="loveLine">I love you 💖🧸</div>
+        </div>
+        <div class="scratch-area">
+          <p class="hint">Scratch to reveal 💌</p>
+          <canvas id="scratchCanvas" width="320" height="200"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
